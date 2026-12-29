@@ -174,7 +174,7 @@ summary::-webkit-details-marker{display:none}.chev{transition:rotate .24s cubic-
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 .liens{position:relative}.liens .lien{position:relative}.trait{position:absolute;left:0;bottom:7px;width:100%;height:2px;border-radius:2px;background:currentColor;pointer-events:none}
 .liens[data-trait] .lien[aria-current]{text-decoration:none!important}
-.liens>.trait{width:1px;transform-origin:0 0;background:#0e6b07;border-radius:0;opacity:0;transition:transform .5s cubic-bezier(.3,.9,.2,1),opacity .25s}.liens>.trait[data-la]{opacity:1}
+.liens>.trait{width:0;background:#0e6b07;opacity:0;transition:transform .5s cubic-bezier(.3,.9,.2,1),width .5s cubic-bezier(.3,.9,.2,1),opacity .25s}.liens>.trait[data-la]{opacity:1}
 @media (prefers-reduced-motion:reduce){.liens>.trait{transition:none}}
 .rec{transition:opacity .4s}[data-anime] .rec:not([data-ici]){opacity:.38}
 .pastille-saute{animation:saute .45s cubic-bezier(.2,.8,.2,1)}@keyframes saute{40%{scale:1.5}}
