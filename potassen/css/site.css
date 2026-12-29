@@ -79,7 +79,7 @@ summary::-webkit-details-marker{display:none}.chev{transition:rotate .24s cubic-
 .article-2 { display: flex; flex-direction: column; padding: clamp(24px, 4vw, 48px); border-radius: 24px; background: #f7f0a8 }
 .img-4 { display: block; width: auto; height: 290px; margin: 0 auto }
 .h3-3 { margin: 28px 0 0; font-size: 30px; line-height: 1.15; font-weight: 650; letter-spacing: -0.015em }
-.p-8 { margin: 24px 0; font-size: 15px }
+.p-8 { margin: 24px 0; font-size: 26px; line-height: 1.2; font-weight: 650 }
 .div-12 { margin-top: auto }
 .dl-1 { margin: 48px 0 0 }
 .div-13 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 4px 24px; padding: 18px 0; border-top: 1px solid #dfe4dc }
