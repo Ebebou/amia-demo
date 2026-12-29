@@ -195,7 +195,9 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid #2f6
 .section-8 { padding: clamp(72px, 10vw, 128px) 0 0; padding-bottom: clamp(72px, 10vw, 128px) }
 .dl-3 { margin: 28px 0 0; display: grid; gap: 16px }
 .dd-3 { margin: 0; color: #5b6459 }
-.div-35 { width: 100%; aspect-ratio: 5 / 4; border-radius: 120px 12px 120px 12px; display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 24px; text-align: center; background: #dfe4dc; color: #4b5449; font-size: 17px }
+.div-35 { width: 100%; aspect-ratio: 5 / 4; border-radius: 120px 12px 120px 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; padding: 24px; text-align: center; background: #dcefcf; color: #1c211b }
+.p-30 { margin: 16px 0 0; font-size: 24px; line-height: 1.2; font-weight: 650; letter-spacing: -0.012em }
+.p-31 { margin: 6px 0 20px; max-width: 28ch }
 .introuvable{min-height:100vh;box-sizing:border-box;padding:48px 16px;display:grid;align-content:center;justify-items:center;gap:20px;text-align:center;font:400 19px/1.5 'Hanken Grotesk',system-ui,sans-serif;color:#1c211b}.introuvable h1{margin:16px 0 0;font-size:clamp(36px,6vw,64px);line-height:1.05;font-weight:650;letter-spacing:-.03em;text-wrap:balance}.introuvable p{margin:0}
 [hidden]{display:none!important}
 .travail{margin:0;padding:10px 16px;background:#1c211b;color:#fff;font:500 15px/1.45 'Hanken Grotesk',system-ui,sans-serif;text-align:center;text-wrap:balance}
