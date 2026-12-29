@@ -29,7 +29,7 @@ a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid #2f6
 @media (max-width:800px){.trois,.cartes{grid-template-columns:minmax(0,1fr)!important}.quatre{grid-template-columns:repeat(2,minmax(0,1fr))!important}.large{grid-column:auto!important}.mosaique{grid-template-rows:260px 150px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}.mosaique img:first-child{grid-row:auto!important;grid-column:span 2}.mur{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
 @media (max-width:480px){.mur figcaption{padding:12px!important;font-size:15px}}
 .evitement{position:absolute;left:16px;top:-80px;z-index:20;padding:12px 20px;border-radius:0 0 12px 12px;background:#fff;color:#1c211b}.evitement:focus{top:0}
-:where(img){height:auto}.bloc{display:contents}.piege{position:absolute;left:-9999px}
+:where(img){height:auto;user-select:none}.bloc{display:contents}.piege{position:absolute;left:-9999px}
 #fin:focus{outline:none}
 .bouton { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; border-radius: 999px; font-size: 17px; font-weight: 600; text-decoration: none; background: #2f6d14; color: #ffffff }
 .bouton-contour { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; border-radius: 999px; font-size: 17px; font-weight: 600; text-decoration: none; border: 1.5px solid #7d867a; color: #2f6d14; background-color: transparent; background-image: none }
