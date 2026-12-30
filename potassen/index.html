@@ -20,9 +20,9 @@
 <link rel="icon" href="images/icone.svg" type="image/svg+xml">
 <link rel="preload" href="polices/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="images/flacon-3d.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=97287044">
+<link rel="stylesheet" href="css/site.css?v=06f9202c">
 <script src="js/apercu.js?v=5f20ca79"></script>
-<script type="module" src="js/potassen.js?v=87d60941"></script>
+<script type="module" src="js/potassen.js?v=22a4b7cd"></script>
 </head>
 <body>
 <p class="travail">Version de travail, à corriger ensemble. Les textes entre crochets et les cadres gris restent à fournir.</p>
@@ -31,7 +31,7 @@
 <p>Ce site n’utilise aucun cookie de suivi. Il garde seulement votre panier sur votre appareil.</p>
 <div class="temoin-actions"><button type="button">J’ai compris</button><a href="donnees-personnelles.html#cookies">En savoir plus</a></div>
 </section>
-<div class="div-1" id="page" data-prix="2500">
+<div class="div-1" id="page" data-prix="2500" data-commande="whatsapp" data-whatsapp="2250716990099">
 <header class="header-1">
 <div class="barre div-2" data-barre>
 <div class="div-3">
@@ -169,7 +169,7 @@
 <section class="section-4" id="commande">
 <h2 class="h2-1"><span class="span-2">Votre commande.</span> Livrée où vous voulez.</h2>
 <div class="div-25">
-<noscript><p>Pour commander ici, activez JavaScript dans votre navigateur.</p></noscript>
+<noscript><p>Pour commander ici, activez JavaScript dans votre navigateur, ou <a href="https://wa.me/2250716990099">écrivez-nous sur WhatsApp</a>.</p></noscript>
 <div class="bloc" data-si="vide"><div>
 <p class="p-16">Votre panier est vide</p>
 <div class="div-26"><button type="button" class="bt b1 bouton" data-clic="premiere">Ajouter une bouteille de 400 ml</button><div class="bloc" data-si="retire" hidden><button type="button" class="bt b2 bouton-contour" data-clic="annuler">Annuler le retrait</button></div></div>
@@ -204,17 +204,25 @@
 <fieldset class="fieldset-2"><legend class="legend-1">Paiement à la livraison</legend>
 <div class="div-34"><label class="choix label-2"><input class="input-2" type="radio" name="paiement" data-coche="pay_especes" checked data-maj="payer_especes">Espèces</label><label class="choix label-2"><input class="input-2" type="radio" name="paiement" data-coche="pay_wave" data-maj="payer_wave">Wave</label><label class="choix label-2"><input class="input-2" type="radio" name="paiement" data-coche="pay_orange" data-maj="payer_orange">Orange Money</label><label class="choix label-2"><input class="input-2" type="radio" name="paiement" data-coche="pay_mtn" data-maj="payer_mtn">MTN MoMo</label></div>
 </fieldset>
-<div><label class="choix label-3"><input class="input-3" id="accord" type="checkbox" name="accord" data-coche="accord" data-maj="accepter" aria-invalid="false" data-a="aria-invalid:inv_accord" aria-describedby="accord-aide"><span>J’accepte qu’AMIA Entreprises utilise ces informations pour préparer et livrer ma commande.</span></label><p class="p-21" id="accord-aide"><span class="bloc" data-si="inv_accord" hidden><span class="span-6" data-t="err_accord"></span></span></p><a class="a-9" href="donnees-personnelles.html" target="_blank" rel="noopener">Vos données personnelles (nouvel onglet)</a></div>
+<div><label class="choix label-3"><input class="input-3" id="accord" type="checkbox" name="accord" data-coche="accord" data-maj="accepter" aria-invalid="false" data-a="aria-invalid:inv_accord" aria-describedby="accord-aide"><span><span class="bloc" data-si="parLien"><span>J’accepte d’envoyer ces informations à AMIA Entreprises par WhatsApp, pour préparer et livrer ma commande.</span></span><span class="bloc" data-si="parSite" hidden><span>J’accepte qu’AMIA Entreprises utilise ces informations pour préparer et livrer ma commande.</span></span></span></label><p class="p-21" id="accord-aide"><span class="bloc" data-si="inv_accord" hidden><span class="span-6" data-t="err_accord"></span></span></p><a class="a-9" href="donnees-personnelles.html" target="_blank" rel="noopener">Vos données personnelles (nouvel onglet)</a></div>
 <div class="bloc" data-si="echec" hidden><div role="alert"><p class="p-22" data-t="message"></p></div></div>
 <p class="piege" aria-hidden="true"><label for="site">Ne pas remplir</label><input id="site" name="site" type="text" tabindex="-1" autocomplete="off"></p>
-<p>Aperçu du site : la commande ne part pas vraiment.</p>
-<button type="submit" class="bt b1 button-3" aria-disabled="false" data-a="aria-disabled:enCours" data-t="bouton">Envoyer la commande</button>
+<p>Aperçu du site : si vous envoyez le message WhatsApp, le vendeur le reçoit vraiment.</p>
+<button type="submit" class="bt b1 button-3" aria-disabled="false" data-a="aria-disabled:enCours" data-t="bouton">Commander sur WhatsApp</button>
 </div>
 </form></div>
+<div class="bloc" data-si="aFinir" hidden><div class="deroule">
+<h3 class="h3-8" tabindex="-1" id="suite">Envoyez le message sur WhatsApp</h3>
+<p class="p-23">Votre commande est déjà écrite. Le vendeur la reçoit quand vous touchez Envoyer dans WhatsApp.</p>
+<p class="p-24" id="resume" data-t="resume"></p>
+<div class="div-35"><a href="https://wa.me/2250716990099" data-a="href:lienWa" target="_blank" rel="noopener" class="bt b1 bouton">Ouvrir WhatsApp</a><button type="button" class="bt b2 bouton-contour" data-clic="copier">Copier le message</button></div>
+<p class="p-25" role="status" data-t="aideCopie"></p>
+<div class="div-36"><button class="button-4" type="button" data-clic="modifier">Modifier la commande</button><button class="button-4" type="button" data-clic="recommencer">Passer une autre commande</button></div>
+</div></div>
 <div class="bloc" data-si="envoyee" hidden><div class="deroule">
-<h3 class="h3-8" tabindex="-1" id="fin">Merci <span data-t="nom"></span>, commande reçue</h3>
+<h3 class="h3-9" tabindex="-1" id="fin">Merci <span data-t="nom"></span>, commande reçue</h3>
 <p class="p-23">Le vendeur a tout ce qu’il faut pour vous livrer. Vous n’avez aucun message à envoyer.</p>
-<dl class="dl-2"><div class="div-35"><dt class="dt-2">Commande</dt><dd class="dd-2">n° <span data-t="numero"></span></dd></div><div class="div-35"><dt class="dt-2">Articles</dt><dd class="dd-2" data-t="recap"></dd></div><div class="div-35"><dt class="dt-2">Livraison</dt><dd class="dd-2" data-t="adresse"></dd></div><div class="div-35"><dt class="dt-2">Reçue par</dt><dd class="dd-2" data-t="recepteur"></dd></div><div class="div-35"><dt class="dt-2">Paiement</dt><dd class="dd-2" data-t="paiement"></dd></div></dl>
+<dl class="dl-2"><div class="div-37"><dt class="dt-2">Commande</dt><dd class="dd-2">n° <span data-t="numero"></span></dd></div><div class="div-37"><dt class="dt-2">Articles</dt><dd class="dd-2" data-t="recap"></dd></div><div class="div-37"><dt class="dt-2">Livraison</dt><dd class="dd-2" data-t="adresse"></dd></div><div class="div-37"><dt class="dt-2">Reçue par</dt><dd class="dd-2" data-t="recepteur"></dd></div><div class="div-37"><dt class="dt-2">Paiement</dt><dd class="dd-2" data-t="paiement"></dd></div></dl>
 <button type="button" class="bt b2 bouton-contour" data-clic="recommencer">Passer une autre commande</button>
 </div></div>
 </div>
@@ -222,8 +230,8 @@
 </div>
 </main>
 <footer class="fonce footer-1">
-<div class="pied div-36">
-<div><img class="img-7" src="images/potassen-clair-complet.svg" width="938" height="196" loading="lazy" decoding="async" alt="Potas’sen"><p class="p-24">Une marque d’AMIA Entreprises</p><a class="a-10" href="../index.html" aria-label="Site d’AMIA Entreprises"><img class="img-8" src="images/amia-clair.svg" width="728" height="236" loading="lazy" decoding="async" alt=""></a></div>
+<div class="pied div-38">
+<div><img class="img-7" src="images/potassen-clair-complet.svg" width="938" height="196" loading="lazy" decoding="async" alt="Potas’sen"><p class="p-26">Une marque d’AMIA Entreprises</p><a class="a-10" href="../index.html" aria-label="Site d’AMIA Entreprises"><img class="img-8" src="images/amia-clair.svg" width="728" height="236" loading="lazy" decoding="async" alt=""></a></div>
 <nav aria-label="Pied de page"><h2 class="h2-2">Potas’sen</h2><a class="a-11" href="#produit">Produit</a><a class="a-11" href="#formats">Formats</a><a class="a-11" href="#cuisiner">Cuisiner</a><a class="a-11" href="#avis">Avis</a><a class="a-11" href="#acheter">Où acheter</a><a class="a-11" href="donnees-personnelles.html">Données personnelles</a></nav>
 <nav aria-label="Contact"><h2 class="h2-2">Nous suivre</h2><a class="a-11" href="https://www.facebook.com/potassen">Facebook</a><a class="a-11" href="https://wa.me/2250716990099">WhatsApp</a></nav>
 </div>
