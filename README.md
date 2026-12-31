@@ -1,3 +1,3 @@
-# Démonstration des sites AMIA Entreprises et Potas'sen
+# Sites AMIA Entreprises et Potas'sen
 
-Version de travail à relire avec le client. Ce n'est pas le site final : la commande y est simulée et des textes et photos restent à fournir.
+Les pages des deux sites, à cette adresse en attendant amia-entreprises.com et potassen.com.
